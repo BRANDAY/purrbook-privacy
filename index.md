@@ -7,7 +7,7 @@ lang: en
 
 ## Purrbook Privacy Policy
 
-Effective: 2026-12-11 · Developer: Purrbook · Contact: SUPPORT-EMAIL-TBD
+Effective: 2026-12-11 · Developer: Purrbook · Contact: [purrbook.help@gmail.com](mailto:purrbook.help@gmail.com)
 
 Purrbook is an FB2 e-book reader with read-aloud and an audiobook player for Android and Windows. It shows no
 ads and has no servers of its own. The Android version sends crash reports (you can turn them off) and, only with
@@ -101,7 +101,7 @@ If this policy changes, the new version will appear on this page with a new date
 
 ## Политика конфиденциальности Purrbook
 
-Действует с: 11.12.2026 · Разработчик: Purrbook · Связь: SUPPORT-EMAIL-TBD
+Действует с: 11.12.2026 · Разработчик: Purrbook · Связь: [purrbook.help@gmail.com](mailto:purrbook.help@gmail.com)
 
 Purrbook — читалка книг FB2 с чтением вслух и проигрыватель аудиокниг для Android и Windows. Мы не
 показываем рекламу и не держим своих серверов. Версия для Android отправляет отчёты о сбоях (их можно выключить) и,
